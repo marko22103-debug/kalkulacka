@@ -24,6 +24,10 @@ int main()
             {
                 printf("%.3f",a/b);
             }
+            break;
+        case 4:
+            printf("%.3f",a*b);
+            break;
     }
     return 0;
 }
