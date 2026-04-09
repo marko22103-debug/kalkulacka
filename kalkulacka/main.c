@@ -12,6 +12,9 @@ int main()
         case 1:
             printf("%.3f",a+b);
             break;
+        case 2:
+            printf("%.3f",a-b);
+            break;
     }
     return 0;
 }
