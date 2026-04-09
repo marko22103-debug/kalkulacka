@@ -15,6 +15,15 @@ int main()
         case 2:
             printf("%.3f",a-b);
             break;
+        case 3:
+            if(b==0)
+            {
+                printf("NAN");
+            }
+            else
+            {
+                printf("%.3f",a/b);
+            }
     }
     return 0;
 }
